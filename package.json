@@ -1,0 +1,15 @@
+{
+  "name": "securechat-relay",
+  "version": "1.0.0",
+  "description": "SecureChat P2P Relay Server",
+  "main": "relay_server.js",
+  "scripts": {
+    "start": "node relay_server.js"
+  },
+  "dependencies": {
+    "ws": "^8.16.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
